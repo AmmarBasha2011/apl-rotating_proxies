@@ -1,0 +1,20 @@
+{
+  "name": "rotating_proxies",
+  "package": "scrapy-rotating-proxies",
+  "version": "1.0.0",
+  "title": "مكتبة rotating_proxies للغة APL",
+  "description": "مكتبة rotating_proxies للغة APL. كلمات عربية للغة APL تلف حزمة rotating_proxies.",
+  "entry": "rotating_proxies_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "scrapy-rotating-proxies"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rotating_proxies"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rotating_proxies"
+}
