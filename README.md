@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة rotating_proxies للغة APL
 
 مكتبة rotating_proxies للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `rotating_proxies`.
